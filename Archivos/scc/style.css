@@ -1,0 +1,50 @@
+/* Resetea márgenes y bordes */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilos generales */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f0f0f0;
+  color: #333;
+  text-align: center;
+}
+
+/* Encabezado */
+header {
+  background: #4CAF50;
+  color: white;
+  padding: 1rem;
+}
+
+/* Galería de imágenes con diseño adaptable */
+.gallery {
+  display: grid;
+  gap: 10px;
+  padding: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+/* Imágenes con bordes redondeados y sombra */
+.gallery img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+/* Efecto al pasar el mouse */
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Pie de página */
+footer {
+  background: #4CAF50;
+  color: white;
+  padding: 1rem;
+  margin-top: 10px;
+}
